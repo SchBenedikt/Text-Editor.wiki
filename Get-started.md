@@ -1,0 +1,11 @@
+# ©️lone the repository
+Use the following command to clone the repository to your local machine:<br>
+`git clone https://github.com/SchBenedikt/Text-Editor.git`
+
+# ⌨️ Install the dependencies
+Navigate to the cloned repository and install the required dependencies by running the following command:<br>
+`pip install -r requirements.txt`
+
+# 🎉 Run the text editor
+Execute the main Python script to launch the text editor application:<br>
+`python text_editor.py`
