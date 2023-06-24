@@ -30,3 +30,10 @@ The New Tab function creates a new tab in the text editor, allowing you to work 
 
 ## ❌ Close Tab
 The Close Tab function closes the currently active tab in the text editor. If there are unsaved changes in the tab, a confirmation dialog will appear, prompting you to confirm the closing of the tab. To close a tab, click on the close button (usually an 'X' icon) on the tab or select the "Close Tab" option in the File menu.
+
+## 💾 Prompt to Save Changes
+The Text Editor includes a prompt that appears when you attempt to close the application or close a tab with unsaved changes. This prompt ensures that you have the option to save your changes before exiting the program.
+<br>
+If you have made modifications to a file but have not saved it, the prompt will ask if you would like to save the changes before closing. You can choose from three options: "Save", "Discard", or "Cancel".<br>
+This prompt provides a safety net to prevent accidental loss of unsaved work. It is recommended to review your changes and save your file before closing to ensure that no important modifications are lost.<br>
+Please note that the prompt will only appear if there are unsaved changes in the file. If you have saved your modifications, the application or tab will close without any prompt.
