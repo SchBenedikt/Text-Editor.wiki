@@ -1,4 +1,9 @@
 # Windows 10/11
+## Install latest version of python
+[Download here!](https://www.python.org/downloads/)
+## Install `pip`
+It is usually already installed automatically, alternatively these instructions for installing pip will help.<br>
+[pip installation tutorial](https://pip.pypa.io/en/stable/installation/)
 ## Clone the repository
 Use the following command to clone the repository to your local machine:<br>
 `git clone https://github.com/SchBenedikt/Text-Editor.git`
