@@ -1,2 +1,2 @@
-# hi. nice to meet you
+# hi. nice to see you again
 Welcome to the Text-Editor wiki!
