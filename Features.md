@@ -6,7 +6,7 @@ The Open File function allows you to open an existing file in the text editor. C
 ## 💾 Save File 
 The Save File function enables you to save the content of the currently active tab as a file. Click on the "Save" option in the File menu or use the corresponding keyboard shortcut (if available). A file save dialog will appear, allowing you to choose a location on your local file system and specify a file name. The content of the active tab will then be saved to the specified file.
 
-##📝 Export as DOCX  
+## 📝 Export as DOCX  
 The Export as DOCX function allows you to export the content of the currently active tab as a DOCX (Microsoft Word) file. Click on the "Export as DOCX" option in the File menu or use the corresponding keyboard shortcut (if available). A file save dialog will appear, prompting you to choose a location and provide a file name for the exported file. The text content will be formatted and saved as a DOCX file.
 
 ## ✏️ Text Formatting  
