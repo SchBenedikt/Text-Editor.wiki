@@ -4,7 +4,8 @@ The Text Editor is a versatile tool that allows you to create, edit, and format 
 
 ## Getting Started
 
-1. **Installation**: Ensure that you have the Text Editor application installed on your device. If not, download and install it from the official website or app store.
+1. **Installation**: Ensure that you have the Text Editor application installed on your device. If not, download and install it from the official website or app store.<br>
+**READ: GET STARTED**
 
 2. **Launch the Application**: Open the Text Editor application by double-clicking on its icon or selecting it from your applications menu.
 
