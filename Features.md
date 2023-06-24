@@ -6,8 +6,11 @@ The Open File function allows you to open an existing file in the text editor. C
 ## 💾 Save File 
 The Save File function enables you to save the content of the currently active tab as a file. Click on the "Save" option in the File menu or use the corresponding keyboard shortcut (if available). A file save dialog will appear, allowing you to choose a location on your local file system and specify a file name. The content of the active tab will then be saved to the specified file.
 
-## 📝 Export as DOCX  
-The Export as DOCX function allows you to export the content of the currently active tab as a DOCX (Microsoft Word) file. Click on the "Export as DOCX" option in the File menu or use the corresponding keyboard shortcut (if available). A file save dialog will appear, prompting you to choose a location and provide a file name for the exported file. The text content will be formatted and saved as a DOCX file.
+## 📝 Export files
+
+1. **Export as DOCX**: To export the content of the active tab as a DOCX (Microsoft Word) file, click on the "File" menu and select "Export as DOCX". Choose a location and provide a file name in the file save dialog, then click "Save". The text content will be formatted and saved as a DOCX file.
+
+2. **Export as TXT**: To export the content of the active tab as a TXT (plain text) file, click on the "File" menu and select "Export as TXT". Choose a location and provide a file name in the file save dialog, then click "Save". The text content will be saved as a plain text file without any formatting.
 
 ## ✏️ Text Formatting  
 The following text formatting options are available:
@@ -37,3 +40,9 @@ The Text Editor includes a prompt that appears when you attempt to close the app
 If you have made modifications to a file but have not saved it, the prompt will ask if you would like to save the changes before closing. You can choose from three options: "Save", "Discard", or "Cancel".<br>
 This prompt provides a safety net to prevent accidental loss of unsaved work. It is recommended to review your changes and save your file before closing to ensure that no important modifications are lost.<br>
 Please note that the prompt will only appear if there are unsaved changes in the file. If you have saved your modifications, the application or tab will close without any prompt.
+
+---
+
+You are now ready to use the Text Editor efficiently and take advantage of its various features. Start creating, editing, formatting, and exporting your text documents with ease using the Text Editor!
+
+*Note: This user guide provides a general overview of the Text Editor's functionalities. For more advanced features and options, refer to the application's documentation or online resources.*
