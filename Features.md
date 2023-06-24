@@ -22,6 +22,9 @@ The Increase Font Size function allows you to increase the font size of the sele
 ## 🔺Change Font
 The Change Font function enables you to change the font of the selected text or the text entered after clicking the button. Click on the font selection dropdown menu in the toolbar and choose a different font from the available options. The selected font will be applied to the selected portion or the subsequent text entered.
 
+## 🎨 Change Text Color
+This feature allows you to modify the color of the selected text or the text entered after clicking the button. You can choose from a wide range of colors to customize the appearance of your text.
+
 ## ➕ New Tab
 The New Tab function creates a new tab in the text editor, allowing you to work on multiple documents simultaneously. Each tab represents a separate document and can be accessed by clicking on the corresponding tab. To create a new tab, click on the "New Tab" option in the File menu or use the corresponding keyboard shortcut (if available).
 
