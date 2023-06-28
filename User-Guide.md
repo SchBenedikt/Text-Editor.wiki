@@ -35,15 +35,23 @@ The Text Editor is a versatile tool that allows you to create, edit, and format 
 
 ## ⬇️ Exporting Files
 
-1. **Export as DOCX**: To export the content of the active tab as a DOCX (Microsoft Word) file, click on the "File" menu and select "Export as DOCX". Choose a location and provide a file name in the file save dialog, then click "Save". The text content will be formatted and saved as a DOCX file.
+To export the content of the active tab as a DOCX (Microsoft Word) file, click on the "File" menu and select "Export as DOCX". Choose a location and provide a file name in the file save dialog, then click "Save". The text content will be formatted and saved as a DOCX file.
 
 ## 💾 Prompt to Save Changes
 
-1. **Confirmation Prompt**: If you attempt to close the application or a tab with unsaved changes, a prompt will appear. This prompt ensures that you don't lose any unsaved work. You will be asked if you want to save the changes before closing. Click "Yes" to save the changes, "No" to discard them, or "Cancel" to continue editing without closing the tab.
+If you attempt to close the application or a tab with unsaved changes, a prompt will appear. This prompt ensures that you don't lose any unsaved work. You will be asked if you want to save the changes before closing. Click "Yes" to save the changes, "No" to discard them, or "Cancel" to continue editing without closing the tab.
 
 ## 🌈 Changing Text Color
 
-1. **Change Text Color**: To change the color of the selected text or new text, click on the "Change Text Color" button in the toolbar. A color picker dialog will appear, allowing you to choose a new color for the text. Select a color and click "OK" to apply the new text color.
+To change the color of the selected text or new text, click on the "Change Text Color" button in the toolbar. A color picker dialog will appear, allowing you to choose a new color for the text. Select a color and click "OK" to apply the new text color.
+
+## 🔺Change Background Color
+The "Change Background Color" function enables you to adjust the background color of the selected text or the text entered after clicking the button. Here's how to use it:
+
+Select the text for which you want to modify the background color or position the cursor at the insertion point for the new text.
+Click on the "Change Background Color" button in the toolbar.
+A color selection dialog will appear, allowing you to choose a color for the background.
+Select a color from the dialog, and the background color of the selected text or subsequent text will be updated accordingly.
 
 ---
 
