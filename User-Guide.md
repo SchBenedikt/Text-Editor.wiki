@@ -53,6 +53,17 @@ Click on the "Change Background Color" button in the toolbar.
 A color selection dialog will appear, allowing you to choose a color for the background.
 Select a color from the dialog, and the background color of the selected text or subsequent text will be updated accordingly.
 
+## 🔍 Search
+The "Search" function allows you to find specific words or phrases within the text. To perform a search, follow these steps:
+
+1. Click on the "Search" button in the toolbar or use the shortcut key assigned to the search functionality.
+A search dialog will appear, prompting you to enter the word or phrase you want to find.
+2. Type the desired word or phrase into the search input field.
+3. Click on the "Search" or "Find" button within the dialog to start the search.
+4. The text editor will locate the first occurrence of the searched word or phrase and highlight it.
+5. If you want to find the next occurrence, click on the "Next" button within the search dialog.
+6. The text editor will continue searching for the next occurrence and highlight it accordingly.
+
 ---
 
 You are now ready to use the Text Editor efficiently and take advantage of its various features. Start creating, editing, and formatting your text documents with ease using the Text Editor!
