@@ -44,6 +44,15 @@ If you have made modifications to a file but have not saved it, the prompt will 
 This prompt provides a safety net to prevent accidental loss of unsaved work. It is recommended to review your changes and save your file before closing to ensure that no important modifications are lost.<br>
 Please note that the prompt will only appear if there are unsaved changes in the file. If you have saved your modifications, the application or tab will close without any prompt.
 
+## 🔍 Search
+The search function in a text editor is a powerful tool that allows users to quickly find specific words or phrases within a document. With just a few clicks, users can locate and navigate to relevant sections of text, making it easier to review, edit, or analyze the content.
+
+By entering a search term or phrase into the search input field, the text editor scans the document and highlights the first occurrence of the search query. This visual indication makes it easy for users to identify the location of the searched word or phrase within the text.
+
+Additionally, the search function often provides options to navigate through multiple occurrences of the search query. Users can click on a "Next" button to move to the next instance of the search term, allowing for efficient browsing and exploration of the document.
+
+The search function is particularly beneficial in lengthy documents or when working with large amounts of text. It saves users from manually scanning through the entire document to find specific information, ultimately saving time and improving productivity.
+
 ---
 
 You are now ready to use the Text Editor efficiently and take advantage of its various features. Start creating, editing, formatting, and exporting your text documents with ease using the Text Editor!
