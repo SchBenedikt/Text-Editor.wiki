@@ -28,6 +28,9 @@ The Change Font function enables you to change the font of the selected text or 
 ## 🎨 Change Text Color
 This feature allows you to modify the color of the selected text or the text entered after clicking the button. You can choose from a wide range of colors to customize the appearance of your text.
 
+## 🎨 Change Text Background Color
+This feature allows you to modify the background color of the selected text or the text entered after clicking the button. You can choose from a wide range of colors to customize the appearance of your text.
+
 ## ➕ New Tab
 The New Tab function creates a new tab in the text editor, allowing you to work on multiple documents simultaneously. Each tab represents a separate document and can be accessed by clicking on the corresponding tab. To create a new tab, click on the "New Tab" option in the File menu or use the corresponding keyboard shortcut (if available).
 
