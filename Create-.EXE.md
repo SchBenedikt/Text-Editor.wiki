@@ -25,3 +25,6 @@ After the command is successfully executed, a new directory named "dist" will be
 Note: Check the output of the command to ensure that no errors or warnings occurred. If necessary, additional dependencies or resources may need to be specified.
 
 That's it! You have successfully converted your Python code to an executable file using PyInstaller and included an image in the build. You can use the generated .exe file from the "dist" directory. The other files and folders are not needed.
+
+# 🥈 Alternative
+You can also use `python -m auto_py_to_exe` and the visual installer.
