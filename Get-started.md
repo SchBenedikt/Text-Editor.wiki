@@ -19,4 +19,4 @@ Navigate to the cloned repository (`cd`) and install the required dependencies b
 
 ## 🏃 Run the text editor
 Execute the main Python script to launch the text editor application:<br>
-`python text_editor.py`
+`python main.py`
