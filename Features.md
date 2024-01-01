@@ -22,6 +22,9 @@ The following text formatting options are available:
 ## 📶 Increase Font Size
 The Increase Font Size function allows you to increase the font size of the selected text or the text entered after clicking the button. If text is selected, clicking the "Increase Font Size" button will increase the font size of the selected portion. If no text is selected, the subsequent text entered will have a larger font size by default until the "Increase Font Size" button is clicked again.
 
+## 🔽 Decrease Font Size
+The Decrease Font Size function allows you to decrease the font size of the selected text or the text entered after clicking the button. If text is selected, clicking the "Decrease Font Size" button will decrease the font size of the selected portion. If no text is selected, the subsequent text entered will have a larger font size by default until the "Decrease Font Size" button is clicked again.
+
 ## 🔺Change Font
 The Change Font function enables you to change the font of the selected text or the text entered after clicking the button. Click on the font selection dropdown menu in the toolbar and choose a different font from the available options. The selected font will be applied to the selected portion or the subsequent text entered.
 
