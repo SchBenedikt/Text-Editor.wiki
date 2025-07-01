@@ -1,63 +1,104 @@
-# Text Editor Functions
+# Feature List
 
-## 📂 Open File
-The Open File function allows you to open an existing file in the text editor. Click on the "Open" option in the File menu or use the corresponding keyboard shortcut (if available). A file selection dialog will appear, prompting you to choose a file from your local file system. Once the file is selected, its content will be loaded into the editor for viewing and editing.
+A comprehensive overview of all features in the Text Editor project.
 
-## 💾 Save File 
-The Save File function enables you to save the content of the currently active tab as a file. Click on the "Save" option in the File menu or use the corresponding keyboard shortcut (if available). A file save dialog will appear, allowing you to choose a location on your local file system and specify a file name. The content of the active tab will then be saved to the specified file.
+## Table of Contents
 
-## 📝 Export files
+* [File Management](#file-management)
+* [Editing & Formatting](#editing--formatting)
+* [Document Layout & View Modes](#document-layout--view-modes)
+* [Tab & Project Management](#tab--project-management)
+* [Search & Navigation](#search--navigation)
+* [Export & Print](#export--print)
+* [AI Tools](#ai-tools)
+* [GitHub Integration](#github-integration)
+* [Developer & About Tools](#developer--about-tools)
+* [Status & Metrics](#status--metrics)
+* [Roadmap](#roadmap)
 
-1. **Export as DOCX**: To export the content of the active tab as a DOCX (Microsoft Word) file, click on the "File" menu and select "Export as DOCX". Choose a location and provide a file name in the file save dialog, then click "Save". The text content will be formatted and saved as a DOCX file.
+## File Management
 
-2. **Export as TXT**: To export the content of the active tab as a TXT (plain text) file, click on the "File" menu and select "Export as TXT". Choose a location and provide a file name in the file save dialog, then click "Save". The text content will be saved as a plain text file without any formatting.
+* Open files (`.txt`, `.md`, `.py`, etc.) via **File → Open**.
+* Save files locally with **File → Save** (Ctrl+S).
+* Export documents as:
+  * DOCX via **Save → Export as DOCX**.
+  * TXT via **Save → Export as TXT**.
 
-## ✏️ Text Formatting  
-The following text formatting options are available:
+## Editing & Formatting
 
-- **Bold**: Apply or remove bold formatting to the selected text or the text entered after clicking the button.
-- *Italic*: Apply or remove italic formatting to the selected text or the text entered after clicking the button.
-- <u>Underline</u>: Apply or remove underline formatting to the selected text or the text entered after clicking the button.
+* Undo/Redo (**Edit → Undo/Redo**, Ctrl+Z / Ctrl+Y).
+* **Text Styles**: Bold, Italic, Underline, Strikethrough, Superscript, Subscript.
+* **Font**: Change font family and adjust font size.
+* **Color**: Set text color and highlight (background color).
+* **Clear Formatting** to remove all character styles.
+* **Lists & Indentation**: Bullets, Numbering, Increase/Decrease indent.
+* **Alignment**: Align Left, Center, Right, Justify.
+* **Insert Table Placeholder** via **Insert → Insert Table**.
+* **Find & Replace** dialog (Ctrl+H) and simple **Search Word** (Ctrl+F).
 
-## 📶 Increase Font Size
-The Increase Font Size function allows you to increase the font size of the selected text or the text entered after clicking the button. If text is selected, clicking the "Increase Font Size" button will increase the font size of the selected portion. If no text is selected, the subsequent text entered will have a larger font size by default until the "Increase Font Size" button is clicked again.
+## Document Layout & View Modes
 
-## 🔽 Decrease Font Size
-The Decrease Font Size function allows you to decrease the font size of the selected text or the text entered after clicking the button. If text is selected, clicking the "Decrease Font Size" button will decrease the font size of the selected portion. If no text is selected, the subsequent text entered will have a larger font size by default until the "Decrease Font Size" button is clicked again.
+* **Read Mode**: View-only layout.
+* **Draft Mode**: Simplified page layout.
+* **Print Layout Mode**: Paginated view resembling printed output.
+* **Print Document** via **Save → Print** (Ctrl+P).
 
-## 🔺Change Font
-The Change Font function enables you to change the font of the selected text or the text entered after clicking the button. Click on the font selection dropdown menu in the toolbar and choose a different font from the available options. The selected font will be applied to the selected portion or the subsequent text entered.
+## Tab & Project Management
 
-## 🎨 Change Text Color
-This feature allows you to modify the color of the selected text or the text entered after clicking the button. You can choose from a wide range of colors to customize the appearance of your text.
+* **Tabbed Interface** to work on multiple documents.
+* **New Tab** (Ctrl+T) and **Close Tab** controls.
+* **Open Empty Tab** by default on startup.
+* **Projects Menu**:
+  * **Login** to GitHub via OAuth.
+  * List and open files from your GitHub repositories.
 
-## 🎨 Change Text Background Color
-This feature allows you to modify the background color of the selected text or the text entered after clicking the button. You can choose from a wide range of colors to customize the appearance of your text.
+## Search & Navigation
 
-## ➕ New Tab
-The New Tab function creates a new tab in the text editor, allowing you to work on multiple documents simultaneously. Each tab represents a separate document and can be accessed by clicking on the corresponding tab. To create a new tab, click on the "New Tab" option in the File menu or use the corresponding keyboard shortcut (if available).
+* **Search Word** (Ctrl+F) for quick lookup.
+* **Find & Replace** (Ctrl+H) for text modifications.
+* **Status Bar** shows:
+  * Word count.
+  * Character count.
+  * Current line number.
+* **Info Dock** provides detailed stats on demand.
 
-## ❌ Close Tab
-The Close Tab function closes the currently active tab in the text editor. If there are unsaved changes in the tab, a confirmation dialog will appear, prompting you to confirm the closing of the tab. To close a tab, click on the close button (usually an 'X' icon) on the tab or select the "Close Tab" option in the File menu.
+## Export & Print
 
-## 💾 Prompt to Save Changes
-The Text Editor includes a prompt that appears when you attempt to close the application or close a tab with unsaved changes. This prompt ensures that you have the option to save your changes before exiting the program.
-<br>
-If you have made modifications to a file but have not saved it, the prompt will ask if you would like to save the changes before closing. You can choose from three options: "Save", "Discard", or "Cancel".<br>
-This prompt provides a safety net to prevent accidental loss of unsaved work. It is recommended to review your changes and save your file before closing to ensure that no important modifications are lost.<br>
-Please note that the prompt will only appear if there are unsaved changes in the file. If you have saved your modifications, the application or tab will close without any prompt.
+* **Export as DOCX**: Generate `.docx` files with formatting.
+* **Export as TXT**: Plain text export.
+* **Print Documents** through system print dialog.
 
-## 🔍 Search
-The search function in a text editor is a powerful tool that allows users to quickly find specific words or phrases within a document. With just a few clicks, users can locate and navigate to relevant sections of text, making it easier to review, edit, or analyze the content.
+## AI Tools
 
-By entering a search term or phrase into the search input field, the text editor scans the document and highlights the first occurrence of the search query. This visual indication makes it easy for users to identify the location of the searched word or phrase within the text.
+* **Enable AI** toggle in **AI Tools** tab.
+* **Autocorrect**: Spelling and grammar corrections.
+* **Improve Writing**: Enhance style and clarity.
+* **Summarize**: Generate concise summaries.
+* **Translate**: Language translation for selected text.
+* **Custom Prompt**: Craft your own AI prompts.
+* **Model Selection**: Choose between `llama3`, `mistral`, `grok-2`, `llama3.1`.
 
-Additionally, the search function often provides options to navigate through multiple occurrences of the search query. Users can click on a "Next" button to move to the next instance of the search term, allowing for efficient browsing and exploration of the document.
+## GitHub Integration
 
-The search function is particularly beneficial in lengthy documents or when working with large amounts of text. It saves users from manually scanning through the entire document to find specific information, ultimately saving time and improving productivity.
+* **OAuth Login** to GitHub with secure token storage.
+* **Auto-login** using saved token (`github_token.txt`).
+* **View Repositories** and **Open Files** directly from GitHub.
+* **Save & Upload** files back to GitHub repositories.
+* **Manage Credentials** via dedicated settings dialog.
+* **Persisted Sessions** for seamless workflow.
 
----
+## Developer & About Tools
 
-You are now ready to use the Text Editor efficiently and take advantage of its various features. Start creating, editing, formatting, and exporting your text documents with ease using the Text Editor!
+* **Contributors View** under **Infos → Developer** shows GitHub contributors.
+* **About Dialog** under **Infos → About** displays current version and latest release info.
+* Direct link to new releases on GitHub.
 
-*Note: This user guide provides a general overview of the Text Editor's functionalities. For more advanced features and options, refer to the application's documentation or online resources.*
+## Status & Metrics
+
+* Real-time **Word** and **Character** counts.
+* **Line Number** display for current cursor position.
+* Optional **Info Dock** for expanded metrics.
+
+## Roadmap
+
+See [IMPROVEMENT_PLAN.md](IMPROVEMENT_PLAN.md) for upcoming features, refactoring efforts, and quality improvements.
